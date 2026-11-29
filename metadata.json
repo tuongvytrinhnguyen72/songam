@@ -1,0 +1,6 @@
+{
+  "name": "Mô phỏng Phản xạ âm & Sóng siêu âm — KHTN 7",
+  "description": "Ứng dụng mô phỏng Vật lí 3D tương tác minh họa bài học KHTN 7: Phản xạ âm, ứng dụng sóng siêu âm đo độ sâu đáy biển (Hình 14.2) và hiện tượng tiếng vang trong phòng lớn - phòng nhỏ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
